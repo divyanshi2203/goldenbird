@@ -58,12 +58,11 @@ npm run data     # runs generate_data.js -> rewrites src/data.js
 
 ## About the images
 
-Photos currently load live from the original site
-(`thegoldenbirdcharitabletrust.com`). The site looks complete immediately but
-depends on that domain. To host the images yourself, download them with the
-script in `../website data/images/`, place them in `public/`, and update the
-URL prefix in `src/data.js`.
+Photos currently load from the existing image URLs on
+`thegoldenbirdcharitabletrust.com`, so the site looks complete immediately. To
+make the project fully self-contained, download the images with the script in
+`../website data/images/`, place them in `public/`, and update the URL prefix
+in `src/data.js`.
 
-The two committee members with no photo on the original site (Babli Rani,
-Seema) automatically render an elegant **golden initials avatar** — no broken
-images.
+The two committee members with no photo in the source data (Babli Rani, Seema)
+automatically render an elegant **golden initials avatar** — no broken images.

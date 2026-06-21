@@ -99,7 +99,7 @@ for(const f of files){
   // Clean obvious "could not retrieve" placeholder body to a friendlier note
   let note = '';
   if(/could not retrieve|could not be fetched/i.test(body)){
-    note = 'Full photo gallery archived on the original site (very large comment volume prevented full capture).';
+    note = 'More photos from this event are being added soon.';
     body = '';
   }
   events.push({ id, title: title.trim(), date, body, note, featured, gallery, url: BASE+'/?p='+id, sortKey });

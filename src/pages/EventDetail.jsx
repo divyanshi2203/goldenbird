@@ -60,15 +60,11 @@ export default function EventDetail() {
               ) : (
                 <div style={{ margin: '0 auto 14px', display: 'inline-block' }}><Bird size={60} color="var(--green-500)" /></div>
               )}
-              <p>This post links to a video or external page on the Trust's channels.</p>
+              <p>Photos for this event are coming soon.</p>
             </div>
           )}
 
-          <div style={{ marginTop: 30 }}>
-            <a className="vid" href={e.url} target="_blank" rel="noopener noreferrer">View this event on the original site {I.arrow}</a>
-          </div>
-
-          <div style={{ display: 'flex', justifyContent: 'space-between', gap: '1rem', marginTop: 40, flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', gap: '1rem', marginTop: 44, flexWrap: 'wrap' }}>
             {prev ? <Link className="btn btn-green" to={'/events/' + prev.id}>{I.back} Previous</Link> : <span />}
             {next ? <Link className="btn btn-green" to={'/events/' + next.id}>Next {I.arrow}</Link> : <span />}
           </div>
